@@ -1,51 +1,40 @@
-# Workflow Lab
+# Workflow Lab — classroom activity
 
-[Open the student workshop](https://nikhilsoi.github.io/AI-Workflow-Lab/)
+[Open the student activity](https://nikhilsoi.github.io/AI-Workflow-Lab/)
 
-An interactive workshop by Nikhil Soi for designing, testing and explaining a small AI-assisted workflow using a Custom GPT or Claude Project.
+A 45–60 minute activity by Nikhil Soi to help students understand and design workflows for their AI agents.
 
-## Students: start here
+## Today’s outcome
 
-1. Open the workshop link above. No GitHub account or API key is required for the workshop.
-2. Explore one of three worked examples: assignment planning, student club events or small business support.
-3. Define your problem and map inputs, actions, decision points, output and human review.
-4. Draft system instructions, a small knowledge file and observable interaction rules.
-5. Practise the four decision scenarios, then build your actual assistant in your chosen platform.
-6. Run real tests, preserve responses and record at least three tested design iterations.
-7. Draft your explanation and reflection; export the design pack and a JSON backup.
+Students leave with a problem statement, workflow map, draft instructions, small knowledge file and at least one interaction rule. The activity has no decision simulator or Design Log task.
 
-The simulator uses scripted teaching scenarios. It does not call an AI model or validate your assistant. Record actual assistant behaviour as your assessment evidence.
+1. Explore examples: assignment planner, student club event assistant, or small business support assistant.
+2. Define one small problem and its intended outcome.
+3. Map inputs, actions, a decision/branch, output and human review.
+4. Draft prompt, context and light harness controls.
+5. Optionally discuss how API, MCP or A2A could connect the workflow to another system.
+6. Identify one risk and a practical control or human checkpoint.
+7. Export the design pack and use it to start building a Custom GPT or Claude Project.
 
-## Assignment alignment
-
-- Working shareable artefact in Custom GPT / Claude Project; check lecturer access.
-- Separate 3–5 minute video walkthrough.
-- Design Log with at least three iterations and rationale.
-- One-page Under-the-Hood explainer connecting prompt, context, harness and a relevant conceptual protocol extension.
-- Responsible Use Reflection of approximately 400–500 words, citing an actual Week 13 reading/framework.
-- Week 15 showcase: five-minute demo and two defence questions.
-
-CRAFT terminology and Week 13 readings should match the taught course; the workshop does not invent a reading list or assume a specific CRAFT variant.
-
-## Facilitator route: 110 minutes
+## Suggested class route — 55 minutes
 
 | Activity | Minutes |
 | --- | ---: |
-| Explore a worked example | 10 |
-| Define the problem | 10 |
+| Explore an example | 5 |
+| Define the problem | 5 |
 | Map the workflow | 15 |
-| Draft three engineering layers | 20 |
-| Decision simulator | 10 |
-| Build and test in chosen platform | 20 |
-| Explain and reflect | 15 |
-| Export and peer review | 10 |
+| Draft instructions, knowledge and rules | 15 |
+| Discuss a specific risk | 5 |
+| Export and explain to a partner | 10 |
 
-Students can continue the three iterations and writing after class. Pair question: where does your workflow ask, act, stop and hand control back to a person?
+Connections are optional if time allows. Pair question: where does your agent ask, act, check and hand control back to a person?
 
-## Drafts and privacy
+## Full assignment later
 
-Workshop drafts are stored in the current browser when local storage is available. They are not submitted to a lecturer or sent to an AI service by this page. Export before leaving, switching device or clearing browser data. Save iteration form entries with the Save iteration button before navigating away. Use fictional/anonymised data; never publish personal records, secrets or API keys in this public repository. Normal GitHub Pages hosting requests still apply.
+The working artefact, 3–5 minute video, at least three design iterations, one-page Under-the-Hood explainer, ~400–500 word reflection citing a Week 13 reading, and Week 15 showcase remain assignment requirements. They are not additional tasks for today’s activity. CRAFT terminology should follow the version taught in class.
 
-## Technical setup
+## Drafts and setup
 
-A self-contained, responsive `index.html` with no package installation, external libraries or model calls. GitHub Pages publishes the `main` branch at `/ (root)`. The workshop supports Markdown design-pack export, plain-text instructions and knowledge files, and JSON backup/restore. The public source contains only teaching content; student drafts stay on their devices.
+Drafts save in the current browser when local storage is available. Download a design pack and JSON backup before leaving or changing devices. This page does not submit student work or call an AI model. Use fictional or anonymised information. The examples are teaching material, not real campus or business policies.
+
+The self-contained responsive `index.html` requires no API key, GitHub account or installation for students. GitHub Pages publishes `main` at `/ (root)`. Downloads include the design pack, instructions, knowledge file and JSON backup/restore.
